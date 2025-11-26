@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_mqtt_app/widgets/mqttView.dart';
 import 'package:flutter_mqtt_app/mqtt/state/MQTTAppState.dart';
 import 'package:provider/provider.dart';
+import 'ui/smart_home_app.dart';
 
 void main() => runApp(MyApp());
 
@@ -31,7 +32,7 @@ class MyApp extends StatelessWidget {
         ),
         home: ChangeNotifierProvider<MQTTAppState>(
           create: (_) => MQTTAppState(),
-          child: MQTTView(),
+          child: SmartHomeApp(),
         ));
   }
 }
